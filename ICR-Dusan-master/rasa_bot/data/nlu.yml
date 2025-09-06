@@ -1,0 +1,41 @@
+version: "3.1"
+nlu:
+  - intent: search_pet
+    examples: |
+      - Pronađi mi psa
+      - Koje mačke imate?
+      - Imate li ribice?
+      - Prikaži mi sve dostupne papagaje
+      - Koji ljubimci su trenutno dostupni?
+
+  - intent: ask_who_are_you
+    examples: |
+      - Ko si ti?
+      - Možeš li se predstaviti?
+      - Reci mi nešto o sebi
+
+  - intent: filter_by_price
+    examples: |
+      - Pronađi ljubimce ispod 5000 RSD
+      - Koji psi su ispod 10.000 dinara?
+      - Ima li ljubimaca u budžetu do 8000 din?
+
+  - intent: add_to_cart
+    examples: |
+      - Dodaj ovog psa u korpu
+      - Želim da kupim ovu mačku
+      - Možeš li mi staviti papagaja u korpu?
+      - Kupi mi ovu ribicu
+
+  - intent: show_cart
+    examples: |
+      - Šta imam u korpi?
+      - Prikaži moju korpu
+      - Šta sam dodao u korpu?
+
+  - intent: help
+    examples: |
+      - Kako da kupim ljubimca?
+      - Koji su uslovi isporuke?
+      - Gde mogu videti više informacija?
+      - Možete li mi pomoći sa kupovinom?

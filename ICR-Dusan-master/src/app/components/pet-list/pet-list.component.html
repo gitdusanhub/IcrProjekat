@@ -1,0 +1,38 @@
+<h2 class="section-title">Pretraga ljubimaca</h2>
+
+<div class="filter-container">
+  <input type="text" [(ngModel)]="filterName" placeholder="Ime ljubimca">
+  <select [(ngModel)]="filterType">
+    <option value="">Sve vrste</option>
+    <option value="Pas">Pas</option>
+    <option value="Mačka">Mačka</option>
+    <option value="Ptica">Ptica</option>
+  </select>
+  <input type="number" [(ngModel)]="filterAge" placeholder="Starost (godine)">
+  <select [(ngModel)]="filterSize">
+    <option value="">Sve veličine</option>
+    <option value="Small">Mala</option>
+    <option value="Medium">Srednja</option>
+    <option value="Large">Velika</option>
+  </select>
+  <input type="text" [(ngModel)]="filterOrigin" placeholder="Poreklo">
+  <input type="number" [(ngModel)]="minPrice" placeholder="Min cena">
+  <input type="number" [(ngModel)]="maxPrice" placeholder="Max cena">
+  <button class="search-btn" (click)="applyFilters()">Pretraži</button>
+</div>
+
+<h3 class="section-title">Lista ljubimaca</h3>
+<div class="pets-grid">
+  <div class="pet-card" *ngFor="let pet of filteredPets">
+    <h3>{{ pet.name }}</h3>
+    <p>{{ pet.description }}</p>
+
+
+    <p><strong>Starost:</strong> {{ pet.age }} godine</p>
+    <p><strong>Veličina:</strong> {{ pet.size }}</p>
+    <p><strong>Poreklo:</strong> {{ pet.origin }}</p>
+
+    <strong>Cena: {{ pet.price }}€</strong>
+    <button class="detail-btn" (click)="goToDetail(pet.id)">Detalji</button>
+  </div>
+</div>

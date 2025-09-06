@@ -1,0 +1,14 @@
+<nav class="navbar">
+  <div class="navbar-logo">
+    <img src="assets/logo.png" alt="Pet Store Logo">
+  </div>
+  <div class="nav-links">
+    <a routerLink="/" routerLinkActive="active">Ljubimci</a> <!-- Vodi na početnu stranu -->
+    <a routerLink="/cart" routerLinkActive="active">Korpa</a>
+    <a routerLink="/profile" routerLinkActive="active">Profil</a>
+  </div>
+  <div class="nav-buttons">
+    <button class="chatbot-btn" (click)="emitToggleChat()">Chatbot</button>
+    <button class="logout-btn" (click)="logout()">Odjavi se</button>
+  </div>
+</nav>

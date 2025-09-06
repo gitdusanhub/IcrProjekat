@@ -1,0 +1,30 @@
+<div class="cart-container">
+  <h2>Vaša korpa</h2>
+
+  <div *ngIf="cart.length > 0; else emptyCart">
+    <div *ngFor="let pet of cart" class="cart-item">
+      <h3>{{ pet.name }}</h3>
+      <p><strong>Cena:</strong> {{ pet.price }}€</p>
+
+      <label>Status:</label>
+      <select class="status-select" [(ngModel)]="pet.status" (change)="updateOrderStatus(pet)">
+        <option value="u toku">U toku</option>
+        <option value="preuzeto">Preuzeto</option>
+        <option value="otkazano">Otkazano</option>
+      </select>
+
+      <div class="cart-buttons">
+        <button class="remove-btn" (click)="removeFromCart(pet)">UKLONI</button>
+      </div>
+    </div>
+
+    <p class="total-price"><strong>Ukupna cena:</strong> {{ getTotalPrice() }}€</p>
+
+    <button class="clear-cart-btn" (click)="clearCart()">OBRIŠI KORPU</button>
+  </div>
+
+  <!-- Poruka ako je korpa prazna -->
+  <ng-template #emptyCart>
+    <p class="empty-cart-message">Korpa je prazna.</p>
+  </ng-template>
+</div>

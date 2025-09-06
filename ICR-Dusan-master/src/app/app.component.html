@@ -1,0 +1,6 @@
+<div class="main-content">
+  <router-outlet></router-outlet>
+</div>
+<app-chat *ngIf="chatbotVisible"></app-chat>
+<app-navbar (toggleChat)="chatbotVisible = !chatbotVisible"></app-navbar>
+<app-navbar (toggleChat)="toggleChatbot()"></app-navbar>

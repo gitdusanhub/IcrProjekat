@@ -1,0 +1,30 @@
+<h2>Korisnički profil</h2>
+
+
+<form *ngIf="user">
+  <label for="name">Ime i prezime:</label>
+  <input id="name" name="name" [(ngModel)]="user.name" type="text" required /><br />
+
+  <label for="email">Email:</label>
+  <input id="email" name="email" [(ngModel)]="user.email" type="email" required /><br />
+
+  <label for="address">Adresa:</label>
+  <input id="address" name="address" [(ngModel)]="user.address" type="text" /><br />
+
+  <label for="phone">Telefon:</label>
+  <input id="phone" name="phone" [(ngModel)]="user.phone" type="text" /><br />
+
+  <button type="button" (click)="updateUser()">Sačuvaj promene</button>
+</form>
+
+<div class="unauthorized-container">
+  <h2>Korisnički profil</h2>
+  <p class="unauthorized-message">Niste prijavljeni.</p>
+
+  <div class="auth-buttons">
+    <a routerLink="/login" class="btn-login">Prijavite se</a>
+    <a routerLink="/register" class="btn-register">Registrujte se</a>
+  </div>
+</div>
+
+

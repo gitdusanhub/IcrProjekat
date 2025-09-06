@@ -1,0 +1,39 @@
+version: "3.1"
+intents:
+  - search_pet
+  - filter_by_price
+  - add_to_cart
+  - show_cart
+  - help
+
+responses:
+  utter_search_pet:
+    - text: "Evo liste ljubimaca koji odgovaraju vašem pretraživanju."
+    - text: "Pronašao sam ove ljubimce za vas!"
+
+  utter_filter_by_price:
+    - text: "Evo ljubimaca u vašem cenovnom rangu."
+    - text: "Pronašao sam ljubimce ispod traženog budžeta."
+
+  utter_add_to_cart:
+    - text: "Ljubimac je dodat u vašu korpu! 🎉"
+    - text: "Dodao sam ljubimca u vašu korpu. Možete nastaviti sa kupovinom."
+
+  utter_show_cart:
+    - text: "Evo šta imate u korpi..."
+    - text: "Vaša korpa trenutno sadrži ove ljubimce."
+
+  utter_help:
+    - text: "Da biste kupili ljubimca, dodajte ga u korpu i završite kupovinu na stranici za plaćanje."
+    - text: "Isporuka se vrši u roku od 5 dana nakon porudžbine."
+
+  utter_goodbye:
+    - text: "Doviđenja! Nadam se da sam pomogao. 😊"
+    - text: "Ćao! Slobodno se vrati ako ti nešto treba."
+
+  utter_iamabot:
+    - text: "Ja sam chatbot koji ti može pomoći sa Pet Store pitanjima! 🐶🐱"
+
+
+  utter_who_are_you:
+    - text: "Ja sam chatbot koji ti može pomoći sa Pet Store pitanjima! 🐶🐱"

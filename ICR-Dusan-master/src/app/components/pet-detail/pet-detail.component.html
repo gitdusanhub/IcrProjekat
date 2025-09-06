@@ -1,0 +1,34 @@
+<div class="pet-detail-container">
+  <h2 class="pet-title">{{ pet?.name }}</h2>
+  <p class="pet-description">{{ pet?.description }}</p>
+  <p class="pet-price"><strong>Cena:</strong> {{ pet?.price }}€</p>
+
+  <div class="review-section">
+    <h3>Ocene</h3>
+    <p *ngIf="pet && pet.reviews.length === 0" class="no-reviews">Nema recenzija.</p>
+    <ul *ngIf="pet && pet.reviews.length > 0" class="review-list">
+      <li *ngFor="let review of pet.reviews" class="review-item">
+        <strong>Ocena:</strong> {{ review.rating }} <br />
+        <strong>Komentar:</strong> {{ review.text }}
+      </li>
+    </ul>
+  </div>
+
+  <div class="add-review-section">
+    <h3>Dodaj recenziju</h3>
+    <div class="review-form">
+      <label for="rating">Ocena: </label>
+      <select id="rating" [(ngModel)]="rating" class="review-select">
+        <option *ngFor="let r of [1,2,3,4,5]" [value]="r">{{ r }}</option>
+      </select>
+
+      <label for="comment">Komentar:</label>
+      <input id="comment" type="text" [(ngModel)]="comment" placeholder="Unesite komentar" class="review-input">
+    </div>
+
+    <div class="button-group">
+      <button class="review-btn" (click)="addReview()">Dodaj recenziju</button>
+      <button class="cart-btn" (click)="addToCart()">Dodaj u korpu</button>
+    </div>
+  </div>
+</div>
